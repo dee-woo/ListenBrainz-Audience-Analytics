@@ -1,0 +1,10 @@
+[project]
+name = "listenbrainz-audience"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["streamlit", "pandas", "duckdb", "pyarrow", "psutil; sys_platform == 'win32'"]
+[dependency-groups]
+dev = ["pytest"]
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

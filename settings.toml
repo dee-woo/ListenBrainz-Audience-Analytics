@@ -1,0 +1,11 @@
+[dashboard]
+title = "Artist audience comparison"
+default_artist_keys = []
+default_window_days = 30
+exclude_top_accounts = false
+top_n = 10
+[data]
+prepared_dir = "prepared/current"
+[cache]
+max_entries = 4
+ttl_seconds = 900

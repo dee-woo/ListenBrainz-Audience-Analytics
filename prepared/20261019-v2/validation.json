@@ -1,0 +1,9 @@
+{
+  "raw_events": 3982075,
+  "accepted_events": 3982075,
+  "rejected_events": 0,
+  "rejection_reasons": {},
+  "grouped_rows": 2967569,
+  "distinct_accounts": 24168,
+  "validation_passed": true
+}

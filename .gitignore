@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+.env
+.env.*
+.streamlit/secrets.toml
+tmp/
+
+# Raw ListenBrainz downloads contain usernames. Never commit them.
+data/
+dataset_listenbrainz/
+*.listens
+*.tar.zst
+
+# Only the published, username-free version is committed.
+prepared/*
+!prepared/current
+!prepared/20261019-v2/
+
+# Written by the check scripts.
+evidence/
