@@ -6,6 +6,8 @@ Built with Python, Streamlit, DuckDB, pandas and Parquet from 3.98 million publi
 
 ![Overview comparing Taylor Swift and BTS](docs/screenshots/overview.png)
 
+**[Try the live app](https://listenbrainz-audience-analytics-dee-woo.streamlit.app/)** (it may take a moment to wake up)
+
 **[Watch the five-minute demo](docs/demo.mp4)** (AI-narrated)
 
 ## Why play counts are not enough
